@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Local Environment / System Files
+.DS_Store
+Thumbs.db
+*.log
+
+# Project-Specific Temporary Files
+test_*.html
+test_*.mjs
+_nuxt_app.js
+test_royal.html
+test_abuauf.mjs
+test_abuauf2.mjs
+test_scraper.html
+test_scraper.mjs
+
+# Data files (often contains sensitive or large data)
+*.xlsx
+*.xls
+*.csv
+
+# System Generated / Artifacts
+.gemini/
+.agents/
+brain/
